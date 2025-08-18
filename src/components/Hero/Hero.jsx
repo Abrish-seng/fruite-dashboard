@@ -12,7 +12,7 @@ const Hero = () => {
             Freshly Delivered
           </h1>
           <h2 className="font-bold">Order Now for Fresh Healty life</h2>
-          <p className="text-lg md:px-20 text-gray-600  text-left mb-6">
+          <p className="text-lg md:ml-40 text-gray-600  text-left mb-6">
             Discover a wide variety of fresh fruits delivered right to your doorstep. Enjoy the taste of nature with our handpicked selection of the finest fruits, sourced from local farms and delivered fresh to you.
           </p>
           <button className="bg-red-900 text-white py-2 px-6 rounded-lg drop-shadow w-auto self-center ">Order Now</button>

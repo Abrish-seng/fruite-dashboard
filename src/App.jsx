@@ -13,8 +13,9 @@ const App = () => {
       <main className="overflow-x-hidden">
         <Navbar />
         <Hero />
-        <Menus />
+        
         <Banner />
+        <Menus />
         <Banner2 />
         <Banner3 />
         <Footer />

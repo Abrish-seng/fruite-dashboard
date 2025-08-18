@@ -6,8 +6,9 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="container bg-white shadow-md p-4 rounded-lg flex items-center justify-around relative">
-      <div className="flex gap-2 items-center">
+    <nav className="">
+     <div className="container bg-white shadow-md p-4 rounded-lg flex items-center justify-between">
+       <div className="flex gap-2 items-center">
         <a href="/" className="text-xl text-yellow-600 font-bold">
           <span className="text-red-700">FRUIT </span> STORE
         </a>
@@ -39,6 +40,7 @@ const Navbar = () => {
           <FiShoppingCart className="text-green-500" />
         </div>
       )}
+     </div>
     </nav>
   );
 };
