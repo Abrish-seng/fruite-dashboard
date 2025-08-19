@@ -6,8 +6,8 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="">
-     <div className="container bg-white shadow-md p-4 rounded-lg flex items-center justify-between">
+    <nav className="container">
+     <div className=" drop-shadow p-4 rounded-lg flex items-center justify-between">
        <div className="flex gap-2 items-center">
         <a href="/" className="text-xl text-yellow-600 font-bold">
           <span className="text-red-700">FRUIT </span> STORE

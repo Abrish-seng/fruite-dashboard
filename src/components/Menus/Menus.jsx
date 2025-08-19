@@ -1,7 +1,7 @@
 import React from "react";
 
 const Menus = () => {
-  return <div>Menus</div>;
+  return <div className="container">Menus</div>;
 };
 
 export default Menus;
