@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const Hero = () => {
   return (
-    <section className="container shadow-md rounded-lg overflow-hidden">
+    <section className="container drop-shadow rounded-lg overflow-hidden">
       <motion.div
         initial={{ opacity: 0, y: -100 }}
         animate={{ opacity: 1, y: 0 }}
@@ -39,9 +39,9 @@ const Hero = () => {
             >
               Discover a wide variety of fresh fruits delivered right to your doorstep. Enjoy the taste of nature with our handpicked selection of the finest fruits, sourced from local farms and delivered fresh to you.
             </motion.p>
-            <button className="bg-pink-700 text-white py-2 px-6 rounded-lg drop-shadow w-auto self-center">
-              Order Now
-            </button>
+            <button className="bg-pink-700 text-white py-2 px-6 rounded-lg drop-shadow w-auto self-center transition duration-300 hover:scale-110 font-bold">
+              Order NOW
+             </button>
           </div>
         </div>
         <motion.div
