@@ -14,9 +14,9 @@ const App = () => {
         <Navbar />
         <Hero />
         <Banner />
-        <Menus />
         <Banner2 />
         <Banner3 />
+        <Menus />
         <Footer />
         
       </main>
