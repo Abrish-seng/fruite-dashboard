@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { FiShoppingCart, FiMenu, FiX } from "react-icons/fi";
 import { FaLeaf } from "react-icons/fa6";
 
@@ -20,7 +20,7 @@ const Navbar = () => {
         <a href="/products" className="hover:text-yellow-600">Products</a>
         <a href="/about" className="hover:text-yellow-600">About Us</a>
         <a href="/contact" className="hover:text-yellow-600">Contact</a>
-        <FiShoppingCart className="text-green-500" />
+        <FiShoppingCart className="text-green-500 " />
       </div>
       {/* Hamburger Icon */}
       <button
